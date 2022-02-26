@@ -12,7 +12,9 @@ https://github.com/openstreetmap-polska/ua_2022/tree/main/Roboczy
 
 ## Apteki
 
-Kolumny jakie mają zostać w pliku z aptekami.
+Uwaga:
+-Kolumny jakie mają zostać w pliku z aptekami.
+-3029 - pusty plik!
 
 Kolumna status nie jest potrzeba.
 
