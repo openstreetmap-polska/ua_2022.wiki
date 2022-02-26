@@ -22,7 +22,29 @@ https://github.com/openstreetmap-polska/ua_2022/tree/main/Roboczy
 
 Kolumny jakie mają zostać w pliku z aptekami
 
-![image](https://user-images.githubusercontent.com/17851752/155846030-23321900-2ac1-4238-bf27-f73d7689f2a9.png)
+identyfikator_apteki
+
+ref
+
+nazwa_apteki - name
+
+bswdjhugvadxgjhfvxhgasfdxchgfashgdcfx
+
+nazwa_ulicy
+
+numer_budynku
+
+numer_lokalu
+
+miejscowosc
+
+miejscowosc
+
+kod_pocztowy
+
+poczta
+
+amenity=pharmacy.
 
 ## Nocna pomoc
 
