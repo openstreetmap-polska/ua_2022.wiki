@@ -14,9 +14,9 @@ https://github.com/openstreetmap-polska/ua_2022/tree/main/Roboczy
 
 1. Uwaga:
 
-1. -Kolumna status nie jest potrzeba.
+1. Kolumna status nie jest potrzeba.
 
-1. -3029 - pusty plik
+1. 3029 - pusty plik
 
 
 
